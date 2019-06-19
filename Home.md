@@ -12,7 +12,7 @@ Welcome to the JavaScript-interview wiki!
 
 * [this](https://medium.com/tech-tajawal/javascript-this-4-rules-7354abdb274c)
 
-* [ prototypal inheritance] (https://medium.com/@kevincennis/prototypal-inheritance-781bccc97edb)
+* [prototypal inheritance](https://medium.com/@kevincennis/prototypal-inheritance-781bccc97edb)
 
 * [null, undefined or undeclared](https://medium.com/@rlynjb/js-interview-question-what-s-the-difference-between-a-variable-that-is-null-undefined-or-bf7233cef1c2)
 
