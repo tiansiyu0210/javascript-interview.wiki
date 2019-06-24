@@ -4,6 +4,8 @@ Welcome to the JavaScript-interview wiki!
 
 2 [questions 2](https://medium.com/@nupoor_neha/javascript-front-end-interview-questions-1cbc5e32792b)
 
+3 [Top 85 JavaScript Interview Questions & Answers](https://www.guru99.com/javascript-interview-questions-answers.html)
+
 
 
 * [setInterval()](https://www.w3schools.com/jsref/met_win_setinterval.asp)
@@ -41,6 +43,8 @@ Welcome to the JavaScript-interview wiki!
 * [Mutable and Immutable](https://howtocreateapps.com/mutable-and-immutable-types-in-javascript-with-examples/)
 
 * [Four Ways to Immutability in JavaScript](https://dev.to/glebec/four-ways-to-immutability-in-javascript-3b3l)
+
+* [Promises and Why Async/Await Wins the Battle](https://medium.com/better-programming/javascript-promises-and-why-async-await-wins-the-battle-4fc9d15d509f)
 
 * []
 
