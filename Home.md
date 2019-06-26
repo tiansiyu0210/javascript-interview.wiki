@@ -30,7 +30,7 @@ Welcome to the JavaScript-interview wiki!
 
 * [Bind](https://www.smashingmagazine.com/2014/01/understanding-javascript-function-prototype-bind/)
 
-[Bind 2](https://juejin.im/post/5afbee096fb9a07ac363a750)
+  [Bind 2](https://juejin.im/post/5afbee096fb9a07ac363a750)
 
 * [attribute vs. property](https://lucybain.com/blog/2014/attribute-vs-property/)
 
@@ -46,6 +46,37 @@ Welcome to the JavaScript-interview wiki!
 
 * [Promises and Why Async/Await Wins the Battle](https://medium.com/better-programming/javascript-promises-and-why-async-await-wins-the-battle-4fc9d15d509f)
 
-* []
+* [IIFE](https://juejin.im/post/5c2f4c8a518825255d2957d1)
+
+* [What is the difference between window, screen, and document in Javascript?](https://stackoverflow.com/questions/9895202/what-is-the-difference-between-window-screen-and-document-in-javascript)
+
+* [Windows](https://developer.mozilla.org/zh-CN/docs/Web/API/Window)
+
+* [Screen](https://developer.mozilla.org/en-US/docs/Web/API/Screen)
+
+## Coding 
+
+`0.1 + 0.2 == 0.3 // false`
+
+`(0.1 + 0.2).toFixed(12) == 0.3 //true`
+
+ How would you make this work?
+
+```
+var add = function(x) {
+    return function(y) { return x + y; };
+}
+```
+
+
+```
+var name = [ "john" ];
+name.unshift( "charlie" );
+name.unshift( "joseph", "Jane" );
+console.log(name);
+//[" joseph "," Jane ", " charlie ", " john "]
+```
+
+
 
 
