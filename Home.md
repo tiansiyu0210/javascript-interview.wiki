@@ -54,6 +54,10 @@ Welcome to the JavaScript-interview wiki!
 
 * [Screen](https://developer.mozilla.org/en-US/docs/Web/API/Screen)
 
+* [What is the difference between sessionstorage, localstorage and Cookies?](https://www.quora.com/What-is-the-difference-between-sessionstorage-localstorage-and-Cookies)
+
+
+
 ## Coding 
 
 `0.1 + 0.2 == 0.3 // false`
